@@ -2,10 +2,28 @@
 
 Collection of customizable Anki flashcard templates with modern and clean themes.
 
+## Support development
+
+### This version
+
+The new color palettes are maintained by [@graves4336](https://github.com/graves4336). If you like them, please [star this repository](https://github.com/graves4336/anki-prettify-2.0) and [follow me on GitHub](https://github.com/graves4336). Donations are welcome too:
+
+<a href="https://www.buymeacoffee.com/graves4336"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=graves4336&button_colour=FFDD00&font_colour=000000&font_family=Bree&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" /></a>
+
+### Original author
+
+Prettify was created by [@pranavdeshai](https://github.com/pranavdeshai): see the [original repository](https://github.com/pranavdeshai/anki-prettify). You can support the original author by
+
+- Starring the [original project](https://github.com/pranavdeshai/anki-prettify)
+- Following [@pranavdeshai](https://github.com/pranavdeshai) on GitHub
+- [Buying them a coffee](https://www.buymeacoffee.com/pranavdeshai)
+- Donating on [Ko-fi](https://ko-fi.com/pranavdeshai)
+
 ![Prettify Cover](res/images/prettify-cover.png)
 
 # Contents
 
+- [Support development](#support-development)
 - [About](#about)
 - [Features](#features)
 - [Themes](#themes)
@@ -14,7 +32,6 @@ Collection of customizable Anki flashcard templates with modern and clean themes
 - [Compatibility](#compatibility)
 - [Requirements](#requirements)
 - [Plans for future](#plans-for-future)
-- [Support development](#support-development)
 
 ## About
 
@@ -53,29 +70,24 @@ Supported on desktop, mobile and web!
 
 ## Themes
 
-| Theme                                          | Download                                        | Font                                                                 |
-| ---------------------------------------------- | ----------------------------------------------- | -------------------------------------------------------------------- |
-| ![Minimal cover](res/images/minimal-cover.png) | [Minimal](themes/minimal/prettify-minimal.apkg) | [Inter](https://rsms.me/inter/)                                      |
-| ![Nord cover](res/images/nord-cover.png)       | [Nord](themes/nord/prettify-nord.apkg)          | [Rubik](https://fonts.google.com/specimen/Rubik)                     |
-| ![Dracula cover](res/images/dracula-cover.png) | [Dracula](themes/dracula/prettify-dracula.apkg) | [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) |
+Every theme follows Anki's day and night modes, except Dracula, which is dark only. Click a cover to see more screenshots.
 
-### Editor palettes
-
-These follow Anki's day and night modes and use the [Inter](https://rsms.me/inter/) font.
-
-| Theme | Light / dark | Download |
+| Theme | Download | Font |
 | --- | --- | --- |
-| Catppuccin Frappé | Latte / Frappé | [Catppuccin Frappé](themes/catppuccin-frappe/prettify-catppuccin-frappe.apkg) |
-| Catppuccin Macchiato | Latte / Macchiato | [Catppuccin Macchiato](themes/catppuccin-macchiato/prettify-catppuccin-macchiato.apkg) |
-| Catppuccin Mocha | Latte / Mocha | [Catppuccin Mocha](themes/catppuccin-mocha/prettify-catppuccin-mocha.apkg) |
-| Tokyo Night | Light / Night | [Tokyo Night](themes/tokyo-night/prettify-tokyo-night.apkg) |
-| One | One Light / One Dark | [One](themes/one/prettify-one.apkg) |
-| Gruvbox | light / dark | [Gruvbox](themes/gruvbox/prettify-gruvbox.apkg) |
-| Solarized | light / dark | [Solarized](themes/solarized/prettify-solarized.apkg) |
-| Night Owl | Light Owl / Night Owl | [Night Owl](themes/night-owl/prettify-night-owl.apkg) |
-| GitHub | light / dark | [GitHub](themes/github/prettify-github.apkg) |
-| Ayu | light / dark | [Ayu](themes/ayu/prettify-ayu.apkg) |
-| Material Theme | Lighter / Darker | [Material Theme](themes/material/prettify-material.apkg) |
+| [![Minimal cover](res/images/minimal-cover.png)](themes/minimal/README.md) | [Minimal](themes/minimal/prettify-minimal.apkg)<br>[Screenshots](themes/minimal/README.md) · [CSS](src/styles/css/minimal.css) | [Inter](https://rsms.me/inter/) |
+| [![Nord cover](res/images/nord-cover.png)](themes/nord/README.md) | [Nord](themes/nord/prettify-nord.apkg)<br>[Screenshots](themes/nord/README.md) · [CSS](src/styles/css/nord.css) | [Rubik](https://fonts.google.com/specimen/Rubik) |
+| [![Dracula cover](res/images/dracula-cover.png)](themes/dracula/README.md) | [Dracula](themes/dracula/prettify-dracula.apkg)<br>[Screenshots](themes/dracula/README.md) · [CSS](src/styles/css/dracula.css) | [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) |
+| [![Catppuccin Frappé cover](res/images/catppuccin-frappe-cover.png)](themes/catppuccin-frappe/README.md) | [Catppuccin Frappé](themes/catppuccin-frappe/prettify-catppuccin-frappe.apkg)<br>[Screenshots](themes/catppuccin-frappe/README.md) · [CSS](src/styles/css/catppuccin-frappe.css) | [Inter](https://rsms.me/inter/) |
+| [![Catppuccin Macchiato cover](res/images/catppuccin-macchiato-cover.png)](themes/catppuccin-macchiato/README.md) | [Catppuccin Macchiato](themes/catppuccin-macchiato/prettify-catppuccin-macchiato.apkg)<br>[Screenshots](themes/catppuccin-macchiato/README.md) · [CSS](src/styles/css/catppuccin-macchiato.css) | [Inter](https://rsms.me/inter/) |
+| [![Catppuccin Mocha cover](res/images/catppuccin-mocha-cover.png)](themes/catppuccin-mocha/README.md) | [Catppuccin Mocha](themes/catppuccin-mocha/prettify-catppuccin-mocha.apkg)<br>[Screenshots](themes/catppuccin-mocha/README.md) · [CSS](src/styles/css/catppuccin-mocha.css) | [Inter](https://rsms.me/inter/) |
+| [![Tokyo Night cover](res/images/tokyo-night-cover.png)](themes/tokyo-night/README.md) | [Tokyo Night](themes/tokyo-night/prettify-tokyo-night.apkg)<br>[Screenshots](themes/tokyo-night/README.md) · [CSS](src/styles/css/tokyo-night.css) | [Inter](https://rsms.me/inter/) |
+| [![One cover](res/images/one-cover.png)](themes/one/README.md) | [One](themes/one/prettify-one.apkg)<br>[Screenshots](themes/one/README.md) · [CSS](src/styles/css/one.css) | [Inter](https://rsms.me/inter/) |
+| [![Gruvbox cover](res/images/gruvbox-cover.png)](themes/gruvbox/README.md) | [Gruvbox](themes/gruvbox/prettify-gruvbox.apkg)<br>[Screenshots](themes/gruvbox/README.md) · [CSS](src/styles/css/gruvbox.css) | [Inter](https://rsms.me/inter/) |
+| [![Solarized cover](res/images/solarized-cover.png)](themes/solarized/README.md) | [Solarized](themes/solarized/prettify-solarized.apkg)<br>[Screenshots](themes/solarized/README.md) · [CSS](src/styles/css/solarized.css) | [Inter](https://rsms.me/inter/) |
+| [![Night Owl cover](res/images/night-owl-cover.png)](themes/night-owl/README.md) | [Night Owl](themes/night-owl/prettify-night-owl.apkg)<br>[Screenshots](themes/night-owl/README.md) · [CSS](src/styles/css/night-owl.css) | [Inter](https://rsms.me/inter/) |
+| [![GitHub cover](res/images/github-cover.png)](themes/github/README.md) | [GitHub](themes/github/prettify-github.apkg)<br>[Screenshots](themes/github/README.md) · [CSS](src/styles/css/github.css) | [Inter](https://rsms.me/inter/) |
+| [![Ayu cover](res/images/ayu-cover.png)](themes/ayu/README.md) | [Ayu](themes/ayu/prettify-ayu.apkg)<br>[Screenshots](themes/ayu/README.md) · [CSS](src/styles/css/ayu.css) | [Inter](https://rsms.me/inter/) |
+| [![Material cover](res/images/material-cover.png)](themes/material/README.md) | [Material](themes/material/prettify-material.apkg)<br>[Screenshots](themes/material/README.md) · [CSS](src/styles/css/material.css) | [Inter](https://rsms.me/inter/) |
 
 ## Instructions
 
@@ -144,13 +156,4 @@ Tested on
 - [ ] Documentation
 - [ ] "Type in the answer" note type
 - [ ] Out of the box support for popular note types (E.g. AnKing note types)
-- [ ] More themes!
-
-## Support development
-
-If you like my work, you can support the development by
-
-- Starring the project on GitHub
-- Following me on GitHub
-- [Buying me a coffee](https://www.buymeacoffee.com/pranavdeshai)
-- Donating on [Ko-fi](https://ko-fi.com/pranavdeshai)
+- [x] ~~More themes!~~
