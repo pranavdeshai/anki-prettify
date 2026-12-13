@@ -49,13 +49,13 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   /* Dark theme */
   background-color: #1a1a1a;
   --text-fg: #b0bec5;
-  --text-fg-faint: #8c8b8b;
+  --text-fg-faint: #b0bec5;
   --text-bg-selected: #323232;
   --card-bg: #212121;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
   --divider: #343434;
-  --tag-fg: #8c8b8b;
+  --tag-fg: #b0bec5;
   --tag-bg: transparent;
   --tag-fg-active: #ff9800;
   --tag-bg-active: transparent;

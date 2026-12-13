@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Darkened faint light-mode highlight colors, including Nord's, to at least 3:1 contrast
+- Brightened Material's dark-mode answer text, deck name and tags to match the main text color
 
 ### Fixed
 
