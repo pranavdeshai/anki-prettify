@@ -2,6 +2,24 @@
 
 Collection of customizable Anki flashcard templates with modern and clean themes.
 
+# Contents
+
+- [About](#about)
+- [Support development](#support-development)
+- [Features](#features)
+- [Themes](#themes)
+- [Instructions](#instructions)
+- [Add-on support](#add-on-support)
+- [Compatibility](#compatibility)
+- [Requirements](#requirements)
+- [Plans for future](#plans-for-future)
+
+## About
+
+Designed all the way from scratch, the goal is to make flashcards much more interesting to look at and reduce distractions, all while preserving the robust functionality Anki offers or even improving upon it.
+
+![Prettify Cover](res/images/prettify-cover.png)
+
 ## Support development
 
 ### This version
@@ -18,24 +36,6 @@ Prettify was created by [@pranavdeshai](https://github.com/pranavdeshai): see th
 - Following [@pranavdeshai](https://github.com/pranavdeshai) on GitHub
 - [Buying them a coffee](https://www.buymeacoffee.com/pranavdeshai)
 - Donating on [Ko-fi](https://ko-fi.com/pranavdeshai)
-
-![Prettify Cover](res/images/prettify-cover.png)
-
-# Contents
-
-- [Support development](#support-development)
-- [About](#about)
-- [Features](#features)
-- [Themes](#themes)
-- [Instructions](#instructions)
-- [Add-on support](#add-on-support)
-- [Compatibility](#compatibility)
-- [Requirements](#requirements)
-- [Plans for future](#plans-for-future)
-
-## About
-
-Designed all the way from scratch, the goal is to make flashcards much more interesting to look at and reduce distractions, all while preserving the robust functionality Anki offers or even improving upon it.
 
 ## Features
 
