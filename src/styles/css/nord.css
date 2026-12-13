@@ -34,20 +34,20 @@ Links:
   --divider: #d8dee9;
   --tag-fg: #4c566a;
   --tag-bg: transparent;
-  --tag-fg-active: #8fbcbb;
+  --tag-fg-active: #5d9c9b;
   --tag-bg-active: transparent;
   --tag-border: #d8dee9;
   --tag-border-active: #8fbcbb;
-  --cloze-fg: #88c0d0;
+  --cloze-fg: #479cb5;
   --cloze-bg: transparent;
-  --link-fg: #81a1c1;
+  --link-fg: #7094b9;
   --link-bg: transparent;
-  --link-fg-active: #8fbcbb;
+  --link-fg-active: #5d9c9b;
   --link-bg-active: #eceff4;
   --bold-fg: #bf616a;
-  --italic-fg: #ebcb8b;
-  --bold-italic-fg: #d08770;
-  --underline-fg: #a3be8c;
+  --italic-fg: #bc8820;
+  --bold-italic-fg: #cc7d64;
+  --underline-fg: #789d59;
 }
 
 .card.night_mode {

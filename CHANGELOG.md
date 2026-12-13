@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Themes: Catppuccin (Frappé, Macchiato and Mocha, each with Latte), Tokyo Night, One, Gruvbox, Solarized, Night Owl, GitHub, Ayu, Material Theme
 - Shared Sass base (`_base.scss`) so a new theme only needs its colors
 
+### Changed
+
+- Darkened faint light-mode highlight colors, including Nord's, to at least 3:1 contrast
+
 ### Fixed
 
 - Bold and italic web font files declared an invalid `wofff2` format

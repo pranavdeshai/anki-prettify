@@ -40,20 +40,20 @@ $light: (
   "divider": $nord4,
   "tag-fg": $nord3,
   "tag-bg": transparent,
-  "tag-fg-active": $nord7,
+  "tag-fg-active": #5d9c9b,
   "tag-bg-active": transparent,
   "tag-border": $nord4,
   "tag-border-active": $nord7,
-  "cloze-fg": $nord8,
+  "cloze-fg": #479cb5,
   "cloze-bg": transparent,
-  "link-fg": $nord9,
+  "link-fg": #7094b9,
   "link-bg": transparent,
-  "link-fg-active": $nord7,
+  "link-fg-active": #5d9c9b,
   "link-bg-active": $nord6,
   "bold-fg": $nord11,
-  "italic-fg": $nord13,
-  "bold-italic-fg": $nord12,
-  "underline-fg": $nord14
+  "italic-fg": #bc8820,
+  "bold-italic-fg": #cc7d64,
+  "underline-fg": #789d59
 );
 
 $dark: (

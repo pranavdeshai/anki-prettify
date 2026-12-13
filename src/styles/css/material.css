@@ -29,20 +29,20 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --divider: #d3e1e8;
   --tag-fg: #546e7a;
   --tag-bg: transparent;
-  --tag-fg-active: #00bcd4;
+  --tag-fg-active: #009cb0;
   --tag-bg-active: transparent;
   --tag-border: #d3e1e8;
-  --tag-border-active: #00bcd4;
+  --tag-border-active: #009cb0;
   --cloze-fg: #7c4dff;
   --cloze-bg: transparent;
-  --link-fg: #39adb5;
+  --link-fg: #349ca4;
   --link-bg: transparent;
-  --link-fg-active: #00bcd4;
+  --link-fg-active: #009cb0;
   --link-bg-active: #e7e7e8;
   --bold-fg: #e53935;
-  --italic-fg: #f6a434;
-  --bold-italic-fg: #f76d47;
-  --underline-fg: #91b859;
+  --italic-fg: #cd7a09;
+  --bold-italic-fg: #f65a2f;
+  --underline-fg: #769a42;
 }
 
 .card.night_mode {
