@@ -1,0 +1,378 @@
+// Shared layout for Prettify themes. A theme file supplies a font and its colors.
+@use "sass:map";
+@use "sass:meta";
+
+// Turns a short list of palette colors into the CSS variables used by the layout.
+@function colors(
+  $page,
+  $card,
+  $text,
+  $faint,
+  $surface,
+  $border,
+  $accent,
+  $cloze,
+  $link,
+  $bold,
+  $italic,
+  $bold-italic,
+  $underline,
+  $shadow: #00000026
+) {
+  @return (
+    "page": $page,
+    "text-fg": $text,
+    "text-fg-faint": $faint,
+    "text-bg-selected": $surface,
+    "card-bg": $card,
+    "card-border": transparent,
+    "card-box-shadow": $shadow,
+    "divider": $border,
+    "tag-fg": $faint,
+    "tag-bg": transparent,
+    "tag-fg-active": $accent,
+    "tag-bg-active": transparent,
+    "tag-border": $border,
+    "tag-border-active": $accent,
+    "cloze-fg": $cloze,
+    "cloze-bg": transparent,
+    "link-fg": $link,
+    "link-bg": transparent,
+    "link-fg-active": $accent,
+    "link-bg-active": $surface,
+    "bold-fg": $bold,
+    "italic-fg": $italic,
+    "bold-italic-fg": $bold-italic,
+    "underline-fg": $underline
+  );
+}
+
+@mixin variables($colors) {
+  background-color: map.get($colors, "page");
+
+  @each $name, $value in map.remove($colors, "page") {
+    --#{$name}: #{$value};
+  }
+}
+
+@mixin font-face($family, $file, $style, $weight, $suffix) {
+  @font-face {
+    font-family: meta.inspect($family);
+    src:
+      local("#{$file}-#{$suffix}"),
+      url("_#{$file}-#{$suffix}.woff2") format("woff2");
+    font-style: $style;
+    font-weight: $weight;
+  }
+}
+
+// $light: omit for a theme that looks the same in day and night mode.
+@mixin theme($font, $font-file, $dark, $light: null) {
+  /* -------------------------------------------------- PREFERENCES */
+  :root {
+    --card-max-width: 40em;
+    --card-text-align: left;
+    --font-size-regular: 16px;
+    --font-size-small: 14px;
+    --font-family: "#{$font}", -apple-system, system-ui, BlinkMacSystemFont,
+      Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    --img-width: 50%;
+    --img-brightness: 1;
+    --img-filter: none;
+  }
+
+  /* -------------------------------------------------- COLORS */
+  @if $light {
+    .card {
+      /* Light theme */
+      @include variables($light);
+    }
+
+    .card.night_mode {
+      /* Dark theme */
+      @include variables($dark);
+    }
+  } @else {
+    .card,
+    .card.night_mode {
+      /* Dark theme only */
+      @include variables($dark);
+    }
+  }
+
+  /* -------------------------------------------------- BACKGROUND */
+  .card {
+    cursor: default;
+    padding: 0.5em 0;
+
+    html:not(.mobile) & {
+      padding: 0.5em;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  /* -------------------------------------------------- FLASHCARD */
+  .prettify-flashcard {
+    background-color: var(--card-bg);
+    border-radius: 0.5em;
+    border: 1px solid var(--card-border);
+    box-shadow: var(--card-box-shadow) 0px 4px 6px;
+    color: var(--text-fg);
+    font-family: var(--font-family);
+    font-size: var(--font-size-regular);
+    line-height: 1.5;
+    margin: 0 auto;
+    max-width: var(--card-max-width);
+    text-align: var(--card-text-align);
+    word-wrap: break-word;
+
+    ::selection {
+      background-color: var(--text-bg-selected);
+    }
+  }
+
+  /* -------------------------------------------------- FIELDS */
+  .prettify-field {
+    margin: 2em;
+
+    .mobile & {
+      margin: 1em;
+    }
+  }
+
+  .prettify-field--back {
+    color: var(--text-fg-faint);
+    font-size: var(--font-size-small);
+  }
+
+  /* -------------------------------------------------- CLOZE */
+  .cloze {
+    background-color: var(--cloze-bg);
+    color: var(--cloze-fg);
+  }
+
+  /* -------------------------------------------------- DECK */
+  .prettify-deck {
+    margin: 2em;
+    display: flex;
+    color: var(--text-fg-faint);
+    font-size: var(--font-size-small);
+    white-space: nowrap;
+
+    .mobile & {
+      margin: 1em;
+    }
+  }
+
+  .prettify-subdeck {
+    text-decoration: underline;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+
+  /* -------------------------------------------------- TAGS */
+  .prettify-tags {
+    margin: 2em;
+    display: flex;
+    flex-flow: row wrap;
+    font-size: var(--font-size-small);
+
+    .mobile & {
+      margin: 1em;
+    }
+  }
+
+  .prettify-tag {
+    all: initial;
+    background-color: var(--tag-bg);
+    border-radius: 0.25em;
+    border: 1px solid var(--tag-border);
+    color: var(--tag-fg);
+    display: inline;
+    font-size: var(--font-size-small);
+    font-family: var(--font-family);
+    font-style: italic;
+    margin: 0 0.5em 0.5em 0;
+    padding: 0.25em;
+    transition: all 0.25s;
+    word-break: break-word;
+
+    &:hover {
+      background-color: var(--tag-bg-active);
+      border: 1px solid var(--tag-border-active);
+      color: var(--tag-fg-active);
+      cursor: pointer;
+    }
+  }
+
+  /* -------------------------------------------------- DIVIDER */
+  .prettify-divider {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px dashed var(--divider);
+    margin: 1em;
+    padding: 0;
+  }
+
+  .prettify-divider--answer {
+    border-bottom: 1px solid var(--divider);
+  }
+
+  /* -------------------------------------------------- IMAGES */
+  img {
+    border-radius: 0.25em;
+    display: block;
+    margin: 1em auto;
+    max-width: var(--img-width) !important;
+    transition:
+      max-width 0.25s 0.1s,
+      opacity 0.25s 0.1s,
+      filter 0.1s,
+      transform 0s;
+
+    .night_mode & {
+      filter: var(--img-filter);
+      opacity: var(--img-brightness);
+    }
+
+    &:hover {
+      cursor: zoom-in;
+      filter: none;
+      max-width: 100% !important;
+      opacity: 1;
+    }
+
+    & + br {
+      display: none;
+    }
+
+    html:not(.mobile) &:active {
+      border: 1px solid var(--link-fg-active);
+      cursor: zoom-out;
+      filter: none;
+      left: 0;
+      max-width: 95% !important;
+      opacity: 1;
+      position: fixed;
+      top: 0;
+      transform: translate(calc(50vw - 50%), calc(50vh - 50%));
+      z-index: 100;
+    }
+  }
+
+  /* -------------------------------------------------- TABLES */
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0 auto;
+    max-width: 100%;
+
+    thead {
+      background-color: var(--text-bg-selected);
+    }
+
+    tr {
+      &:nth-of-type(even) {
+        background-color: var(--text-bg-selected);
+      }
+
+      &:first-child {
+        th {
+          &:first-child {
+            border-top-left-radius: 0.5em;
+          }
+
+          &:last-child {
+            border-top-right-radius: 0.5em;
+          }
+        }
+      }
+
+      &:last-child {
+        td {
+          &:first-child {
+            border-bottom-left-radius: 0.5em;
+          }
+
+          &:last-child {
+            border-bottom-right-radius: 0.5em;
+          }
+        }
+      }
+    }
+
+    th {
+      border-bottom: solid 1px var(--card-border);
+      border-left: solid 1px var(--card-border);
+      border-top: solid 1px var(--card-border);
+      padding: 0.5em;
+
+      &:last-child {
+        border-right: solid 1px var(--card-border);
+      }
+    }
+
+    td {
+      border-bottom: solid 1px var(--card-border);
+      border-left: solid 1px var(--card-border);
+      padding: 0.5em;
+
+      &:last-of-type {
+        border-right: solid 1px var(--card-border);
+      }
+    }
+  }
+
+  /* -------------------------------------------------- HYPERLINKS */
+  a {
+    &,
+    &:visited {
+      text-decoration: none;
+      color: var(--link-fg);
+      border-radius: 0.25em;
+      padding: 0 0.1em;
+      transition: all 0.1s;
+    }
+
+    &:hover,
+    &:active {
+      color: var(--link-fg-active);
+      background-color: var(--link-bg-active);
+    }
+  }
+
+  /* -------------------------------------------------- FORMATTING */
+  b,
+  strong {
+    color: var(--bold-fg);
+  }
+
+  i,
+  em {
+    color: var(--italic-fg);
+  }
+
+  b > i,
+  i > b {
+    color: var(--bold-italic-fg);
+  }
+
+  u {
+    color: var(--underline-fg);
+  }
+
+  pre {
+    white-space: normal;
+  }
+
+  /* -------------------------------------------------- CUSTOM FONTS */
+  @include font-face($font, $font-file, normal, normal, "Regular");
+  @include font-face($font, $font-file, normal, bold, "Bold");
+  @include font-face($font, $font-file, italic, normal, "Italic");
+  @include font-face($font, $font-file, italic, bold, "BoldItalic");
+
+  /* -------------------------------------------------- END OF THEME */
+}

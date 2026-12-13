@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: Night Owl (Light Owl and Night Owl)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #f0f0f0,
+  $card: #fbfbfb,
+  $text: #403f53,
+  $faint: #5f5e72,
+  $surface: #e8e8e8,
+  $border: #d9d9d9,
+  $accent: #994cc3,
+  $cloze: #0c969b,
+  $link: #4876d6,
+  $bold: #de3d3b,
+  $italic: #c96765,
+  $bold-italic: #aa0982,
+  $underline: #08916a
+);
+
+$dark: base.colors(
+  $page: #010e1a,
+  $card: #011627,
+  $text: #d6deeb,
+  $faint: #a7b6c9,
+  $surface: #122d42,
+  $border: #1d3b53,
+  $accent: #c792ea,
+  $cloze: #7fdbca,
+  $link: #82aaff,
+  $bold: #ef5350,
+  $italic: #ecc48d,
+  $bold-italic: #f78c6c,
+  $underline: #addb67
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

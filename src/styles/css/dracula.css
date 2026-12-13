@@ -7,14 +7,14 @@ Links:
 - GitHub: https://github.com/pranavdeshai
 - Buy Me a Coffee: https://www.buymeacoffee.com/pranavdeshai
 - Ko-fi: https://ko-fi.com/pranavdeshai
-
+*/
 /* -------------------------------------------------- PREFERENCES */
 :root {
   --card-max-width: 40em;
   --card-text-align: left;
   --font-size-regular: 16px;
   --font-size-small: 14px;
-  --font-family: "Source Sans Pro", -apple-system, sytem-ui, BlinkMacSystemFont,
+  --font-family: "Source Sans Pro", -apple-system, system-ui, BlinkMacSystemFont,
     Segoe UI, Roboto, Helvetica, Arial, sans-serif;
   --img-width: 50%;
   --img-brightness: 1;
@@ -91,7 +91,7 @@ html:not(.mobile) .card {
 }
 
 .prettify-field--back {
-  color: var(--text-fg);
+  color: var(--text-fg-faint);
   font-size: var(--font-size-small);
 }
 
@@ -139,6 +139,7 @@ html:not(.mobile) .card {
   display: inline;
   font-size: var(--font-size-small);
   font-family: var(--font-family);
+  font-style: italic;
   margin: 0 0.5em 0.5em 0;
   padding: 0.25em;
   transition: all 0.25s;
@@ -244,13 +245,12 @@ table td:last-of-type {
 /* -------------------------------------------------- HYPERLINKS */
 a, a:visited {
   text-decoration: none;
-  color: var(--link-fg-active);
+  color: var(--link-fg);
   border-radius: 0.25em;
   padding: 0 0.1em;
   transition: all 0.1s;
 }
 a:hover, a:active {
-  text-decoration: underline;
   color: var(--link-fg-active);
   background-color: var(--link-bg-active);
 }
@@ -281,27 +281,41 @@ pre {
 
 /* -------------------------------------------------- CUSTOM FONTS */
 @font-face {
-  font-family: Source Sans Pro;
+  font-family: "Source Sans Pro";
   src: local("SourceSansPro-Regular"), url("_SourceSansPro-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: normal;
 }
 @font-face {
-  font-family: Source Sans Pro;
-  src: local("SourceSansPro-Bold"), url("_SourceSansPro-Bold.woff2") format("wofff2");
+  font-family: "Source Sans Pro";
+  src: local("SourceSansPro-Bold"), url("_SourceSansPro-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: bold;
 }
 @font-face {
-  font-family: Source Sans Pro;
-  src: local("SourceSansPro-Italic"), url("_SourceSansPro-Italic.woff2") format("wofff2");
+  font-family: "Source Sans Pro";
+  src: local("SourceSansPro-Italic"), url("_SourceSansPro-Italic.woff2") format("woff2");
   font-style: italic;
   font-weight: normal;
 }
 @font-face {
-  font-family: Source Sans Pro;
-  src: local("SourceSansPro-BoldItalic"), url("_SourceSansPro-BoldItalic.woff2") format("wofff2");
+  font-family: "Source Sans Pro";
+  src: local("SourceSansPro-BoldItalic"), url("_SourceSansPro-BoldItalic.woff2") format("woff2");
   font-style: italic;
   font-weight: bold;
 }
 /* -------------------------------------------------- END OF THEME */
+.prettify-tag {
+  font-style: normal;
+}
+
+.prettify-field--back {
+  color: var(--text-fg);
+}
+
+a, a:visited {
+  color: var(--link-fg-active);
+}
+a:hover, a:active {
+  text-decoration: underline;
+}

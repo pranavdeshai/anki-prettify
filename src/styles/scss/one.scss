@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: One (One Light and One Dark)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #eaeaeb,
+  $card: #fafafa,
+  $text: #383a42,
+  $faint: #696c77,
+  $surface: #e5e5e6,
+  $border: #d4d4d6,
+  $accent: #a626a4,
+  $cloze: #0184bc,
+  $link: #4078f2,
+  $bold: #e45649,
+  $italic: #c18401,
+  $bold-italic: #986801,
+  $underline: #50a14f
+);
+
+$dark: base.colors(
+  $page: #21252b,
+  $card: #282c34,
+  $text: #abb2bf,
+  $faint: #9da5b4,
+  $surface: #3e4451,
+  $border: #4b5263,
+  $accent: #c678dd,
+  $cloze: #56b6c2,
+  $link: #61afef,
+  $bold: #e06c75,
+  $italic: #e5c07b,
+  $bold-italic: #d19a66,
+  $underline: #98c379
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

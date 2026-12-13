@@ -59,6 +59,22 @@ Supported on desktop, mobile and web!
 | ![Nord cover](res/images/nord-cover.png)       | [Nord](themes/nord/prettify-nord.apkg)          | [Rubik](https://fonts.google.com/specimen/Rubik)                     |
 | ![Dracula cover](res/images/dracula-cover.png) | [Dracula](themes/dracula/prettify-dracula.apkg) | [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) |
 
+### Editor palettes
+
+These follow Anki's day and night modes and use the [Inter](https://rsms.me/inter/) font.
+
+| Theme | Light / dark | Download |
+| --- | --- | --- |
+| Catppuccin | Latte / Mocha | [Catppuccin](themes/catppuccin/prettify-catppuccin.apkg) |
+| Tokyo Night | Day / Night | [Tokyo Night](themes/tokyo-night/prettify-tokyo-night.apkg) |
+| One | One Light / One Dark | [One](themes/one/prettify-one.apkg) |
+| Gruvbox | light / dark | [Gruvbox](themes/gruvbox/prettify-gruvbox.apkg) |
+| Solarized | light / dark | [Solarized](themes/solarized/prettify-solarized.apkg) |
+| Night Owl | Light Owl / Night Owl | [Night Owl](themes/night-owl/prettify-night-owl.apkg) |
+| GitHub | light / dark | [GitHub](themes/github/prettify-github.apkg) |
+| Ayu | light / dark | [Ayu](themes/ayu/prettify-ayu.apkg) |
+| Material Theme | Lighter / Darker | [Material Theme](themes/material/prettify-material.apkg) |
+
 ## Instructions
 
 ### Installation

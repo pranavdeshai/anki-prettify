@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: GitHub (light and dark)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #f6f8fa,
+  $card: #ffffff,
+  $text: #1f2328,
+  $faint: #59636e,
+  $surface: #eaeef2,
+  $border: #d0d7de,
+  $accent: #8250df,
+  $cloze: #1b7c83,
+  $link: #0969da,
+  $bold: #cf222e,
+  $italic: #9a6700,
+  $bold-italic: #bc4c00,
+  $underline: #1a7f37
+);
+
+$dark: base.colors(
+  $page: #010409,
+  $card: #0d1117,
+  $text: #e6edf3,
+  $faint: #9198a1,
+  $surface: #161b22,
+  $border: #30363d,
+  $accent: #bc8cff,
+  $cloze: #39c5cf,
+  $link: #58a6ff,
+  $bold: #ff7b72,
+  $italic: #d29922,
+  $bold-italic: #ffa657,
+  $underline: #3fb950
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

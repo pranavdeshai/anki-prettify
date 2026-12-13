@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: Ayu (light and dark)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #f3f4f5,
+  $card: #fcfcfc,
+  $text: #5c6166,
+  $faint: #6b7075,
+  $surface: #eceef0,
+  $border: #dcdee0,
+  $accent: #a37acc,
+  $cloze: #399ee6,
+  $link: #399ee6,
+  $bold: #f07171,
+  $italic: #f2ae49,
+  $bold-italic: #fa8d3e,
+  $underline: #86b300
+);
+
+$dark: base.colors(
+  $page: #0b0e14,
+  $card: #11151c,
+  $text: #bfbdb6,
+  $faint: #9b9a94,
+  $surface: #1b202a,
+  $border: #2d323d,
+  $accent: #d2a6ff,
+  $cloze: #59c2ff,
+  $link: #39bae6,
+  $bold: #f07178,
+  $italic: #ffb454,
+  $bold-italic: #ff8f40,
+  $underline: #aad94c
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

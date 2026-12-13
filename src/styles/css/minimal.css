@@ -14,7 +14,7 @@ Links:
   --card-text-align: left;
   --font-size-regular: 16px;
   --font-size-small: 14px;
-  --font-family: "Inter", -apple-system, sytem-ui, BlinkMacSystemFont, Segoe UI,
+  --font-family: "Inter", -apple-system, system-ui, BlinkMacSystemFont, Segoe UI,
     Roboto, Helvetica, Arial, sans-serif;
   --img-width: 50%;
   --img-brightness: 0.75;
@@ -305,19 +305,19 @@ pre {
 }
 @font-face {
   font-family: Inter;
-  src: local("Inter-Bold"), url("_Inter-Bold.woff2") format("wofff2");
+  src: local("Inter-Bold"), url("_Inter-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: bold;
 }
 @font-face {
   font-family: Inter;
-  src: local("Inter-Italic"), url("_Inter-Italic.woff2") format("wofff2");
+  src: local("Inter-Italic"), url("_Inter-Italic.woff2") format("woff2");
   font-style: italic;
   font-weight: normal;
 }
 @font-face {
   font-family: Inter;
-  src: local("Inter-BoldItalic"), url("_Inter-BoldItalic.woff2") format("wofff2");
+  src: local("Inter-BoldItalic"), url("_Inter-BoldItalic.woff2") format("woff2");
   font-style: italic;
   font-weight: bold;
 }

@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: Solarized (light and dark)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #eee8d5,
+  $card: #fdf6e3,
+  $text: #586e75,
+  $faint: #657b83,
+  $surface: #eee8d5,
+  $border: #d9d2c2,
+  $accent: #6c71c4,
+  $cloze: #2aa198,
+  $link: #268bd2,
+  $bold: #dc322f,
+  $italic: #b58900,
+  $bold-italic: #cb4b16,
+  $underline: #859900
+);
+
+$dark: base.colors(
+  $page: #00212b,
+  $card: #002b36,
+  $text: #93a1a1,
+  $faint: #839496,
+  $surface: #073642,
+  $border: #0f4a5a,
+  $accent: #6c71c4,
+  $cloze: #2aa198,
+  $link: #268bd2,
+  $bold: #dc322f,
+  $italic: #b58900,
+  $bold-italic: #cb4b16,
+  $underline: #859900
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

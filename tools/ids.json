@@ -49,5 +49,158 @@
             "deck_id": 1735475348,
             "note_id": 1554162403
         }
+    },
+    "ayu": {
+        "basic": {
+            "model_id": 2038508236,
+            "deck_id": 1687733424,
+            "note_id": 1637892445
+        },
+        "basic_reverse": {
+            "model_id": 1555575652,
+            "deck_id": 1238543132,
+            "note_id": 1656857841
+        },
+        "cloze": {
+            "model_id": 1576498371,
+            "deck_id": 1598192626,
+            "note_id": 1908920862
+        }
+    },
+    "catppuccin": {
+        "basic": {
+            "model_id": 1089429404,
+            "deck_id": 1476769426,
+            "note_id": 1690748847
+        },
+        "basic_reverse": {
+            "model_id": 1257859840,
+            "deck_id": 1179980869,
+            "note_id": 2099388008
+        },
+        "cloze": {
+            "model_id": 1680199151,
+            "deck_id": 1417888390,
+            "note_id": 1081719351
+        }
+    },
+    "github": {
+        "basic": {
+            "model_id": 1329681555,
+            "deck_id": 2059234224,
+            "note_id": 1979123472
+        },
+        "basic_reverse": {
+            "model_id": 1576541436,
+            "deck_id": 1389345461,
+            "note_id": 1337187032
+        },
+        "cloze": {
+            "model_id": 2122008018,
+            "deck_id": 1203798395,
+            "note_id": 1470313042
+        }
+    },
+    "gruvbox": {
+        "basic": {
+            "model_id": 1400048153,
+            "deck_id": 1787625259,
+            "note_id": 2051073492
+        },
+        "basic_reverse": {
+            "model_id": 1372495017,
+            "deck_id": 1993129716,
+            "note_id": 1251130989
+        },
+        "cloze": {
+            "model_id": 1689095022,
+            "deck_id": 1761909849,
+            "note_id": 1473215598
+        }
+    },
+    "material": {
+        "basic": {
+            "model_id": 1813496352,
+            "deck_id": 1762367084,
+            "note_id": 1964538087
+        },
+        "basic_reverse": {
+            "model_id": 1223154469,
+            "deck_id": 1668415158,
+            "note_id": 1594690081
+        },
+        "cloze": {
+            "model_id": 1245525436,
+            "deck_id": 1277522863,
+            "note_id": 1553801844
+        }
+    },
+    "night-owl": {
+        "basic": {
+            "model_id": 2084181508,
+            "deck_id": 1767086680,
+            "note_id": 1849214751
+        },
+        "basic_reverse": {
+            "model_id": 2021840738,
+            "deck_id": 1336169446,
+            "note_id": 1778286350
+        },
+        "cloze": {
+            "model_id": 1899242241,
+            "deck_id": 1742462596,
+            "note_id": 1549460151
+        }
+    },
+    "one": {
+        "basic": {
+            "model_id": 2078452352,
+            "deck_id": 1717694347,
+            "note_id": 1436220982
+        },
+        "basic_reverse": {
+            "model_id": 1526582037,
+            "deck_id": 1832463004,
+            "note_id": 1300120138
+        },
+        "cloze": {
+            "model_id": 1087572808,
+            "deck_id": 1538707348,
+            "note_id": 1840335342
+        }
+    },
+    "solarized": {
+        "basic": {
+            "model_id": 1788256641,
+            "deck_id": 1768849157,
+            "note_id": 1137783153
+        },
+        "basic_reverse": {
+            "model_id": 1443472459,
+            "deck_id": 1084712492,
+            "note_id": 1665100366
+        },
+        "cloze": {
+            "model_id": 1537172475,
+            "deck_id": 1428441553,
+            "note_id": 1684914182
+        }
+    },
+    "tokyo-night": {
+        "basic": {
+            "model_id": 1612313185,
+            "deck_id": 1677258660,
+            "note_id": 1313662096
+        },
+        "basic_reverse": {
+            "model_id": 1372989515,
+            "deck_id": 2104662929,
+            "note_id": 2143972382
+        },
+        "cloze": {
+            "model_id": 1569367795,
+            "deck_id": 1852290090,
+            "note_id": 1840037382
+        }
     }
 }

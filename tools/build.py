@@ -14,6 +14,22 @@ FONTS = {
     "minimal": "Inter",
     "nord": "Rubik",
     "dracula": "Source Sans Pro",
+    "catppuccin": "Inter",
+    "tokyo-night": "Inter",
+    "one": "Inter",
+    "gruvbox": "Inter",
+    "solarized": "Inter",
+    "night-owl": "Inter",
+    "github": "Inter",
+    "ayu": "Inter",
+    "material": "Inter",
+}
+
+# Deck names for themes where capitalizing the file name isn't enough
+DISPLAY_NAMES = {
+    "tokyo-night": "Tokyo Night",
+    "night-owl": "Night Owl",
+    "github": "GitHub",
 }
 
 # Field contents for each note type
@@ -186,7 +202,7 @@ for t in ids:
 
         deck = genanki.Deck(
             ids[t][n]["deck_id"],
-            f"Prettify::{t.capitalize()}::{n.capitalize().replace('_',' ')}",
+            f"Prettify::{DISPLAY_NAMES.get(t, t.capitalize())}::{n.capitalize().replace('_',' ')}",
         )
 
         note = genanki.Note(
@@ -198,6 +214,8 @@ for t in ids:
 
         deck.add_model(model)
         deck.add_note(note)
+
+        (root / "themes" / t / "notetypes").mkdir(parents=True, exist_ok=True)
 
         # Note type-wise packages
         genanki.Package(deck).write_to_file(

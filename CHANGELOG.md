@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Themes: Catppuccin, Tokyo Night, One, Gruvbox, Solarized, Night Owl, GitHub, Ayu, Material Theme
+- Shared Sass base (`_base.scss`) so a new theme only needs its colors
+
+### Fixed
+
+- Bold and italic web font files declared an invalid `wofff2` format
+- Misspelled `system-ui` font fallback
+
 ## [0.1.3] - 2023-01-15
 
 ### Fixed
