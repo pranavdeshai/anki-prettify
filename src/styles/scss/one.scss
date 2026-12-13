@@ -13,29 +13,29 @@ $light: base.colors(
   $faint: #696c77,
   $surface: #e5e5e6,
   $border: #d4d4d6,
-  $accent: #a626a4,
-  $cloze: #0184bc,
+  $accent: #4078f2,
+  $cloze: #4078f2,
   $link: #4078f2,
-  $bold: #e45649,
-  $italic: #c18401,
-  $bold-italic: #986801,
-  $underline: #50a14f
+  $bold: #b76b01,
+  $italic: #a626a4,
+  $bold-italic: #e45649,
+  $underline: #0184bc
 );
 
 $dark: base.colors(
   $page: #21252b,
   $card: #282c34,
   $text: #abb2bf,
-  $faint: #9da5b4,
+  $faint: #828997,
   $surface: #3e4451,
   $border: #4b5263,
-  $accent: #c678dd,
-  $cloze: #56b6c2,
+  $accent: #61afef,
+  $cloze: #61afef,
   $link: #61afef,
-  $bold: #e06c75,
-  $italic: #e5c07b,
-  $bold-italic: #d19a66,
-  $underline: #98c379
+  $bold: #d19a66,
+  $italic: #c678dd,
+  $bold-italic: #e06c75,
+  $underline: #56b6c2
 );
 
 @include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

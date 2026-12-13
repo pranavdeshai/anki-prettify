@@ -14,7 +14,9 @@ FONTS = {
     "minimal": "Inter",
     "nord": "Rubik",
     "dracula": "Source Sans Pro",
-    "catppuccin": "Inter",
+    "catppuccin-frappe": "Inter",
+    "catppuccin-macchiato": "Inter",
+    "catppuccin-mocha": "Inter",
     "tokyo-night": "Inter",
     "one": "Inter",
     "gruvbox": "Inter",
@@ -27,6 +29,9 @@ FONTS = {
 
 # Deck names for themes where capitalizing the file name isn't enough
 DISPLAY_NAMES = {
+    "catppuccin-frappe": "Catppuccin Frappé",
+    "catppuccin-macchiato": "Catppuccin Macchiato",
+    "catppuccin-mocha": "Catppuccin Mocha",
     "tokyo-night": "Tokyo Night",
     "night-owl": "Night Owl",
     "github": "GitHub",
@@ -99,7 +104,7 @@ os.system(
 print("Compiled SCSS to CSS")
 
 # Update genanki IDs
-with open(root / "tools" / "ids.json", "r+") as ids_file:
+with open(root / "tools" / "ids.json", "r+", encoding="utf-8") as ids_file:
     ids = json.load(ids_file)
     ids_file.seek(0)
 

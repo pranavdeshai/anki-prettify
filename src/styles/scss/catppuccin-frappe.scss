@@ -1,0 +1,41 @@
+@use "base";
+
+/* Prettify: Catppuccin Frappe (Latte by day)
+
+Version: 0.1.3
+Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
+*/
+
+$light: base.colors(
+  $page: #dce0e8,
+  $card: #eff1f5,
+  $text: #4c4f69,
+  $faint: #5c5f77,
+  $surface: #ccd0da,
+  $border: #bcc0cc,
+  $accent: #8839ef,
+  $cloze: #8839ef,
+  $link: #1e66f5,
+  $bold: #d20f39,
+  $italic: #d20f39,
+  $bold-italic: #d20f39,
+  $underline: #40a02b
+);
+
+$dark: base.colors(
+  $page: #232634,
+  $card: #303446,
+  $text: #c6d0f5,
+  $faint: #a5adce,
+  $surface: #414559,
+  $border: #51576d,
+  $accent: #ca9ee6,
+  $cloze: #ca9ee6,
+  $link: #8caaee,
+  $bold: #e78284,
+  $italic: #e78284,
+  $bold-italic: #e78284,
+  $underline: #a6d189
+);
+
+@include base.theme("Inter", "Inter", $dark: $dark, $light: $light);

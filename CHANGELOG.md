@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Themes: Catppuccin, Tokyo Night, One, Gruvbox, Solarized, Night Owl, GitHub, Ayu, Material Theme
+- Themes: Catppuccin (Frappé, Macchiato and Mocha, each with Latte), Tokyo Night, One, Gruvbox, Solarized, Night Owl, GitHub, Ayu, Material Theme
 - Shared Sass base (`_base.scss`) so a new theme only needs its colors
 
 ### Fixed

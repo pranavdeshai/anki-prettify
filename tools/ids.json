@@ -67,23 +67,6 @@
             "note_id": 1908920862
         }
     },
-    "catppuccin": {
-        "basic": {
-            "model_id": 1089429404,
-            "deck_id": 1476769426,
-            "note_id": 1690748847
-        },
-        "basic_reverse": {
-            "model_id": 1257859840,
-            "deck_id": 1179980869,
-            "note_id": 2099388008
-        },
-        "cloze": {
-            "model_id": 1680199151,
-            "deck_id": 1417888390,
-            "note_id": 1081719351
-        }
-    },
     "github": {
         "basic": {
             "model_id": 1329681555,
@@ -201,6 +184,57 @@
             "model_id": 1569367795,
             "deck_id": 1852290090,
             "note_id": 1840037382
+        }
+    },
+    "catppuccin-frappe": {
+        "basic": {
+            "model_id": 1510845418,
+            "deck_id": 1919653826,
+            "note_id": 1936731142
+        },
+        "basic_reverse": {
+            "model_id": 1866278121,
+            "deck_id": 1844793128,
+            "note_id": 1424142235
+        },
+        "cloze": {
+            "model_id": 2145760658,
+            "deck_id": 1556476520,
+            "note_id": 1418141178
+        }
+    },
+    "catppuccin-macchiato": {
+        "basic": {
+            "model_id": 1549798252,
+            "deck_id": 1892010129,
+            "note_id": 1749937050
+        },
+        "basic_reverse": {
+            "model_id": 1838048163,
+            "deck_id": 1298495340,
+            "note_id": 1189007995
+        },
+        "cloze": {
+            "model_id": 1112326453,
+            "deck_id": 2001502295,
+            "note_id": 1306079866
+        }
+    },
+    "catppuccin-mocha": {
+        "basic": {
+            "model_id": 1457764727,
+            "deck_id": 1325353252,
+            "note_id": 1810608734
+        },
+        "basic_reverse": {
+            "model_id": 1739599307,
+            "deck_id": 2070516931,
+            "note_id": 1680936463
+        },
+        "cloze": {
+            "model_id": 1915863063,
+            "deck_id": 1937252171,
+            "note_id": 1203584345
         }
     }
 }

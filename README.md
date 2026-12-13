@@ -65,8 +65,10 @@ These follow Anki's day and night modes and use the [Inter](https://rsms.me/inte
 
 | Theme | Light / dark | Download |
 | --- | --- | --- |
-| Catppuccin | Latte / Mocha | [Catppuccin](themes/catppuccin/prettify-catppuccin.apkg) |
-| Tokyo Night | Day / Night | [Tokyo Night](themes/tokyo-night/prettify-tokyo-night.apkg) |
+| Catppuccin Frappé | Latte / Frappé | [Catppuccin Frappé](themes/catppuccin-frappe/prettify-catppuccin-frappe.apkg) |
+| Catppuccin Macchiato | Latte / Macchiato | [Catppuccin Macchiato](themes/catppuccin-macchiato/prettify-catppuccin-macchiato.apkg) |
+| Catppuccin Mocha | Latte / Mocha | [Catppuccin Mocha](themes/catppuccin-mocha/prettify-catppuccin-mocha.apkg) |
+| Tokyo Night | Light / Night | [Tokyo Night](themes/tokyo-night/prettify-tokyo-night.apkg) |
 | One | One Light / One Dark | [One](themes/one/prettify-one.apkg) |
 | Gruvbox | light / dark | [Gruvbox](themes/gruvbox/prettify-gruvbox.apkg) |
 | Solarized | light / dark | [Solarized](themes/solarized/prettify-solarized.apkg) |

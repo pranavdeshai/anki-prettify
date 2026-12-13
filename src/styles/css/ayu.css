@@ -19,57 +19,57 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
 /* -------------------------------------------------- COLORS */
 .card {
   /* Light theme */
-  background-color: #f3f4f5;
+  background-color: #f8f9fa;
   --text-fg: #5c6166;
-  --text-fg-faint: #6b7075;
-  --text-bg-selected: #eceef0;
+  --text-fg-faint: #5c6166;
+  --text-bg-selected: #ebeef0;
   --card-bg: #fcfcfc;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
-  --divider: #dcdee0;
-  --tag-fg: #6b7075;
+  --divider: rgba(107, 125, 143, 0.1215686275);
+  --tag-fg: #5c6166;
   --tag-bg: transparent;
-  --tag-fg-active: #a37acc;
+  --tag-fg-active: #f29718;
   --tag-bg-active: transparent;
-  --tag-border: #dcdee0;
-  --tag-border-active: #a37acc;
-  --cloze-fg: #399ee6;
+  --tag-border: rgba(107, 125, 143, 0.1215686275);
+  --tag-border-active: #f29718;
+  --cloze-fg: #fa8532;
   --cloze-bg: transparent;
-  --link-fg: #399ee6;
+  --link-fg: #55b4d4;
   --link-bg: transparent;
-  --link-fg-active: #a37acc;
-  --link-bg-active: #eceef0;
+  --link-fg-active: #f29718;
+  --link-bg-active: #ebeef0;
   --bold-fg: #f07171;
-  --italic-fg: #f2ae49;
-  --bold-italic-fg: #fa8d3e;
+  --italic-fg: #f07171;
+  --bold-italic-fg: #f07171;
   --underline-fg: #86b300;
 }
 
 .card.night_mode {
   /* Dark theme */
-  background-color: #0b0e14;
+  background-color: #0d1017;
   --text-fg: #bfbdb6;
-  --text-fg-faint: #9b9a94;
-  --text-bg-selected: #1b202a;
-  --card-bg: #11151c;
+  --text-fg-faint: #bfbdb6;
+  --text-bg-selected: #161a24;
+  --card-bg: #10141c;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
-  --divider: #2d323d;
-  --tag-fg: #9b9a94;
+  --divider: #1b1f29;
+  --tag-fg: #bfbdb6;
   --tag-bg: transparent;
-  --tag-fg-active: #d2a6ff;
+  --tag-fg-active: #e6b450;
   --tag-bg-active: transparent;
-  --tag-border: #2d323d;
-  --tag-border-active: #d2a6ff;
-  --cloze-fg: #59c2ff;
+  --tag-border: #1b1f29;
+  --tag-border-active: #e6b450;
+  --cloze-fg: #ff8f40;
   --cloze-bg: transparent;
   --link-fg: #39bae6;
   --link-bg: transparent;
-  --link-fg-active: #d2a6ff;
-  --link-bg-active: #1b202a;
+  --link-fg-active: #e6b450;
+  --link-bg-active: #161a24;
   --bold-fg: #f07178;
-  --italic-fg: #ffb454;
-  --bold-italic-fg: #ff8f40;
+  --italic-fg: #f07178;
+  --bold-italic-fg: #f07178;
   --underline-fg: #aad94c;
 }
 

@@ -21,13 +21,13 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   /* Light theme */
   background-color: #f0f0f0;
   --text-fg: #403f53;
-  --text-fg-faint: #5f5e72;
-  --text-bg-selected: #e8e8e8;
+  --text-fg-faint: #403f53;
+  --text-bg-selected: #e0e0e0;
   --card-bg: #fbfbfb;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
   --divider: #d9d9d9;
-  --tag-fg: #5f5e72;
+  --tag-fg: #403f53;
   --tag-bg: transparent;
   --tag-fg-active: #994cc3;
   --tag-bg-active: transparent;
@@ -35,42 +35,42 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --tag-border-active: #994cc3;
   --cloze-fg: #0c969b;
   --cloze-bg: transparent;
-  --link-fg: #4876d6;
+  --link-fg: #ff869a;
   --link-bg: transparent;
   --link-fg-active: #994cc3;
-  --link-bg-active: #e8e8e8;
-  --bold-fg: #de3d3b;
-  --italic-fg: #c96765;
+  --link-bg-active: #e0e0e0;
+  --bold-fg: #4876d6;
+  --italic-fg: #994cc3;
   --bold-italic-fg: #aa0982;
-  --underline-fg: #08916a;
+  --underline-fg: #4876d6;
 }
 
 .card.night_mode {
   /* Dark theme */
   background-color: #010e1a;
   --text-fg: #d6deeb;
-  --text-fg-faint: #a7b6c9;
-  --text-bg-selected: #122d42;
+  --text-fg-faint: #5f7e97;
+  --text-bg-selected: #1d3b53;
   --card-bg: #011627;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
-  --divider: #1d3b53;
-  --tag-fg: #a7b6c9;
+  --divider: #122d42;
+  --tag-fg: #5f7e97;
   --tag-bg: transparent;
   --tag-fg-active: #c792ea;
   --tag-bg-active: transparent;
-  --tag-border: #1d3b53;
+  --tag-border: #122d42;
   --tag-border-active: #c792ea;
   --cloze-fg: #7fdbca;
   --cloze-bg: transparent;
-  --link-fg: #82aaff;
+  --link-fg: #ff869a;
   --link-bg: transparent;
   --link-fg-active: #c792ea;
-  --link-bg-active: #122d42;
-  --bold-fg: #ef5350;
-  --italic-fg: #ecc48d;
+  --link-bg-active: #1d3b53;
+  --bold-fg: #c5e478;
+  --italic-fg: #c792ea;
   --bold-italic-fg: #f78c6c;
-  --underline-fg: #addb67;
+  --underline-fg: #82b1ff;
 }
 
 /* -------------------------------------------------- BACKGROUND */

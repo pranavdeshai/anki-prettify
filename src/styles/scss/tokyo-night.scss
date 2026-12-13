@@ -1,37 +1,37 @@
 @use "base";
 
-/* Prettify: Tokyo Night (Day and Night)
+/* Prettify: Tokyo Night (Light and Night)
 
 Version: 0.1.3
 Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettify
 */
 
 $light: base.colors(
-  $page: #d0d5e3,
-  $card: #e1e2e7,
-  $text: #3760bf,
-  $faint: #4c5a94,
-  $surface: #c4c8da,
-  $border: #a8aecb,
-  $accent: #9854f1,
-  $cloze: #007197,
-  $link: #2e7de9,
-  $bold: #f52a65,
-  $italic: #8c6c3e,
-  $bold-italic: #b15c00,
-  $underline: #587539
+  $page: #d6d8df,
+  $card: #e6e7ed,
+  $text: #343b58,
+  $faint: #6c6e75,
+  $surface: #d6d8df,
+  $border: #c1c2c7,
+  $accent: #5a3e8e,
+  $cloze: #5a3e8e,
+  $link: #33635c,
+  $bold: #8c4351,
+  $italic: #8f5e15,
+  $bold-italic: #965027,
+  $underline: #385f0d
 );
 
 $dark: base.colors(
   $page: #16161e,
   $card: #1a1b26,
   $text: #c0caf5,
-  $faint: #a9b1d6,
-  $surface: #292e42,
-  $border: #3b4261,
+  $faint: #9aa5ce,
+  $surface: #24283b,
+  $border: #414868,
   $accent: #bb9af7,
-  $cloze: #7dcfff,
-  $link: #7aa2f7,
+  $cloze: #bb9af7,
+  $link: #73daca,
   $bold: #f7768e,
   $italic: #e0af68,
   $bold-italic: #ff9e64,

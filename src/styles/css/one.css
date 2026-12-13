@@ -29,48 +29,48 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --divider: #d4d4d6;
   --tag-fg: #696c77;
   --tag-bg: transparent;
-  --tag-fg-active: #a626a4;
+  --tag-fg-active: #4078f2;
   --tag-bg-active: transparent;
   --tag-border: #d4d4d6;
-  --tag-border-active: #a626a4;
-  --cloze-fg: #0184bc;
+  --tag-border-active: #4078f2;
+  --cloze-fg: #4078f2;
   --cloze-bg: transparent;
   --link-fg: #4078f2;
   --link-bg: transparent;
-  --link-fg-active: #a626a4;
+  --link-fg-active: #4078f2;
   --link-bg-active: #e5e5e6;
-  --bold-fg: #e45649;
-  --italic-fg: #c18401;
-  --bold-italic-fg: #986801;
-  --underline-fg: #50a14f;
+  --bold-fg: #b76b01;
+  --italic-fg: #a626a4;
+  --bold-italic-fg: #e45649;
+  --underline-fg: #0184bc;
 }
 
 .card.night_mode {
   /* Dark theme */
   background-color: #21252b;
   --text-fg: #abb2bf;
-  --text-fg-faint: #9da5b4;
+  --text-fg-faint: #828997;
   --text-bg-selected: #3e4451;
   --card-bg: #282c34;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
   --divider: #4b5263;
-  --tag-fg: #9da5b4;
+  --tag-fg: #828997;
   --tag-bg: transparent;
-  --tag-fg-active: #c678dd;
+  --tag-fg-active: #61afef;
   --tag-bg-active: transparent;
   --tag-border: #4b5263;
-  --tag-border-active: #c678dd;
-  --cloze-fg: #56b6c2;
+  --tag-border-active: #61afef;
+  --cloze-fg: #61afef;
   --cloze-bg: transparent;
   --link-fg: #61afef;
   --link-bg: transparent;
-  --link-fg-active: #c678dd;
+  --link-fg-active: #61afef;
   --link-bg-active: #3e4451;
-  --bold-fg: #e06c75;
-  --italic-fg: #e5c07b;
-  --bold-italic-fg: #d19a66;
-  --underline-fg: #98c379;
+  --bold-fg: #d19a66;
+  --italic-fg: #c678dd;
+  --bold-italic-fg: #e06c75;
+  --underline-fg: #56b6c2;
 }
 
 /* -------------------------------------------------- BACKGROUND */

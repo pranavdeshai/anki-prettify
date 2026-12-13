@@ -20,7 +20,7 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
 .card {
   /* Light theme */
   background-color: #eeeeee;
-  --text-fg: #455a64;
+  --text-fg: #546e7a;
   --text-fg-faint: #546e7a;
   --text-bg-selected: #e7e7e8;
   --card-bg: #fafafa;
@@ -29,44 +29,44 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
   --divider: #d3e1e8;
   --tag-fg: #546e7a;
   --tag-bg: transparent;
-  --tag-fg-active: #7c4dff;
+  --tag-fg-active: #00bcd4;
   --tag-bg-active: transparent;
   --tag-border: #d3e1e8;
-  --tag-border-active: #7c4dff;
-  --cloze-fg: #39adb5;
+  --tag-border-active: #00bcd4;
+  --cloze-fg: #7c4dff;
   --cloze-bg: transparent;
-  --link-fg: #6182b8;
+  --link-fg: #39adb5;
   --link-bg: transparent;
-  --link-fg-active: #7c4dff;
+  --link-fg-active: #00bcd4;
   --link-bg-active: #e7e7e8;
   --bold-fg: #e53935;
-  --italic-fg: #b26a00;
+  --italic-fg: #f6a434;
   --bold-italic-fg: #f76d47;
-  --underline-fg: #5e8a2f;
+  --underline-fg: #91b859;
 }
 
 .card.night_mode {
   /* Dark theme */
   background-color: #1a1a1a;
-  --text-fg: #eeffff;
-  --text-fg-faint: #b0bec5;
-  --text-bg-selected: #2c2c2c;
+  --text-fg: #b0bec5;
+  --text-fg-faint: #8c8b8b;
+  --text-bg-selected: #323232;
   --card-bg: #212121;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
-  --divider: #424242;
-  --tag-fg: #b0bec5;
+  --divider: #343434;
+  --tag-fg: #8c8b8b;
   --tag-bg: transparent;
-  --tag-fg-active: #c792ea;
+  --tag-fg-active: #ff9800;
   --tag-bg-active: transparent;
-  --tag-border: #424242;
-  --tag-border-active: #c792ea;
-  --cloze-fg: #89ddff;
+  --tag-border: #343434;
+  --tag-border-active: #ff9800;
+  --cloze-fg: #c792ea;
   --cloze-bg: transparent;
-  --link-fg: #82aaff;
+  --link-fg: #80cbc4;
   --link-bg: transparent;
-  --link-fg-active: #c792ea;
-  --link-bg-active: #2c2c2c;
+  --link-fg-active: #ff9800;
+  --link-bg-active: #323232;
   --bold-fg: #f07178;
   --italic-fg: #ffcb6b;
   --bold-italic-fg: #f78c6c;

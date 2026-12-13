@@ -20,57 +20,57 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
 .card {
   /* Light theme */
   background-color: #f6f8fa;
-  --text-fg: #1f2328;
-  --text-fg-faint: #59636e;
+  --text-fg: #24292f;
+  --text-fg-faint: #57606a;
   --text-bg-selected: #eaeef2;
   --card-bg: #ffffff;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
   --divider: #d0d7de;
-  --tag-fg: #59636e;
+  --tag-fg: #57606a;
   --tag-bg: transparent;
-  --tag-fg-active: #8250df;
+  --tag-fg-active: #0969da;
   --tag-bg-active: transparent;
   --tag-border: #d0d7de;
-  --tag-border-active: #8250df;
-  --cloze-fg: #1b7c83;
+  --tag-border-active: #0969da;
+  --cloze-fg: #8250df;
   --cloze-bg: transparent;
   --link-fg: #0969da;
   --link-bg: transparent;
-  --link-fg-active: #8250df;
+  --link-fg-active: #0969da;
   --link-bg-active: #eaeef2;
   --bold-fg: #cf222e;
   --italic-fg: #9a6700;
-  --bold-italic-fg: #bc4c00;
-  --underline-fg: #1a7f37;
+  --bold-italic-fg: #953800;
+  --underline-fg: #116329;
 }
 
 .card.night_mode {
   /* Dark theme */
   background-color: #010409;
-  --text-fg: #e6edf3;
-  --text-fg-faint: #9198a1;
+  --text-fg: #c9d1d9;
+  --text-fg-faint: #8b949e;
   --text-bg-selected: #161b22;
   --card-bg: #0d1117;
   --card-border: transparent;
   --card-box-shadow: rgba(0, 0, 0, 0.1490196078);
   --divider: #30363d;
-  --tag-fg: #9198a1;
+  --tag-fg: #8b949e;
   --tag-bg: transparent;
-  --tag-fg-active: #bc8cff;
+  --tag-fg-active: #58a6ff;
   --tag-bg-active: transparent;
   --tag-border: #30363d;
-  --tag-border-active: #bc8cff;
-  --cloze-fg: #39c5cf;
+  --tag-border-active: #58a6ff;
+  --cloze-fg: #d2a8ff;
   --cloze-bg: transparent;
   --link-fg: #58a6ff;
   --link-bg: transparent;
-  --link-fg-active: #bc8cff;
+  --link-fg-active: #58a6ff;
   --link-bg-active: #161b22;
   --bold-fg: #ff7b72;
   --italic-fg: #d29922;
   --bold-italic-fg: #ffa657;
-  --underline-fg: #3fb950;
+  --underline-fg: #7ee787;
 }
 
 /* -------------------------------------------------- BACKGROUND */

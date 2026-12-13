@@ -9,33 +9,33 @@ Based on Prettify by @pranavdeshai: https://github.com/pranavdeshai/anki-prettif
 $light: base.colors(
   $page: #f6f8fa,
   $card: #ffffff,
-  $text: #1f2328,
-  $faint: #59636e,
+  $text: #24292f,
+  $faint: #57606a,
   $surface: #eaeef2,
   $border: #d0d7de,
-  $accent: #8250df,
-  $cloze: #1b7c83,
+  $accent: #0969da,
+  $cloze: #8250df,
   $link: #0969da,
   $bold: #cf222e,
   $italic: #9a6700,
-  $bold-italic: #bc4c00,
-  $underline: #1a7f37
+  $bold-italic: #953800,
+  $underline: #116329
 );
 
 $dark: base.colors(
   $page: #010409,
   $card: #0d1117,
-  $text: #e6edf3,
-  $faint: #9198a1,
+  $text: #c9d1d9,
+  $faint: #8b949e,
   $surface: #161b22,
   $border: #30363d,
-  $accent: #bc8cff,
-  $cloze: #39c5cf,
+  $accent: #58a6ff,
+  $cloze: #d2a8ff,
   $link: #58a6ff,
   $bold: #ff7b72,
   $italic: #d29922,
   $bold-italic: #ffa657,
-  $underline: #3fb950
+  $underline: #7ee787
 );
 
 @include base.theme("Inter", "Inter", $dark: $dark, $light: $light);
